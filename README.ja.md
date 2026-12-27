@@ -10,7 +10,6 @@
 [![Platform](https://img.shields.io/badge/Windows-Native-0078D6?logo=windows&logoColor=white)](#動作環境とクイックスタート)
 [![Protocol](https://img.shields.io/badge/MCP-Streamable%20HTTP-6366F1)](#3-共有-streamable-http-mcp-通信バス)
 [![Frontend](https://img.shields.io/badge/React-19%20%2B%20Tailwind%20v4-0EA5E9?logo=react&logoColor=white)](#8-デュアルテーマ-ui-と可観測性)
-[![Tests](https://img.shields.io/badge/Tests-54%20Passing-10B981)](#テストとドキュメント)
 
 <p>
   <a href="./README.md">English</a> ·
@@ -162,7 +161,7 @@ npm.cmd run stop     # 安全停止
 npm.cmd run status   # 稼働確認
 npm.cmd run dev      # 開発モード（Server :4388 + Vite :5173）
 npm.cmd run build    # プロダクションビルド
-npm.cmd run test     # 全 54 件の自動テスト実行
+npm.cmd run test     # 自動テストを実行し、端末で結果を確認
 ```
 
 > 💡 旧 `AIWork` からの移行：初回起動時に `data/aiwork.sqlite` を検出すると自動的に `data/gcdwork.sqlite` へ移行され、旧 `AIWORK_*` 環境変数も後方互換で読み込まれます。
@@ -178,7 +177,7 @@ npm.cmd run test     # 全 54 件の自動テスト実行
 
 ## テストとドキュメント
 
-- **自動テスト 54 / 54 合格**：SQLite 永続化・MCP 権限・自動 Git 初期化 & Worktree / Junction 安全解除・コンフリクトロールバック・Codex 再開差分課金・Diff レビューまとめ送信・並列自動パイプライン・予算ガードレール・ランチャー PID 検証を網羅。
+- **自動テストの対象**：SQLite 永続化・MCP 権限・自動 Git 初期化 & Worktree / Junction 安全解除・コンフリクトロールバック・Codex 再開差分課金・Diff レビューまとめ送信・並列自動パイプライン・予算ガードレール・ランチャー PID 検証を網羅。
 - **関連ドキュメント**：
   - [docs/PROJECT_STRUCTURE.md](docs/PROJECT_STRUCTURE.md) — システム図・ディレクトリ構成・SQLite 9 テーブル・MCP ツール仕様
   - [docs/ARCHITECTURE_PLAN.md](docs/ARCHITECTURE_PLAN.md) — 設計原則・安全ガードレール・フェーズ別ロードマップ（Phase 0〜3 完了、Phase 4 でデスクトップアプリ化を計画中）

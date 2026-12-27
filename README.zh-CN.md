@@ -10,7 +10,6 @@
 [![Platform](https://img.shields.io/badge/Windows-Native-0078D6?logo=windows&logoColor=white)](#环境要求与快速启动)
 [![Protocol](https://img.shields.io/badge/MCP-Streamable%20HTTP-6366F1)](#3-共享-streamable-http-mcp-通信总线)
 [![Frontend](https://img.shields.io/badge/React-19%20%2B%20Tailwind%20v4-0EA5E9?logo=react&logoColor=white)](#8-双主题现代工作台与可观测性)
-[![Tests](https://img.shields.io/badge/Tests-54%20Passing-10B981)](#开发测试与项目文档)
 
 <p>
   <a href="./README.md">English</a> ·
@@ -193,7 +192,7 @@ npm.cmd run status
 # 开发模式（后端 :4388 热重载 + Vite 前端 :5173 热更新）
 npm.cmd run dev
 
-# 构建前后端生产产物 & 运行全部 54 项自动化集成测试
+# 构建前后端并运行集成测试，结果以终端汇总为准
 npm.cmd run build
 npm.cmd run test
 ```
@@ -243,7 +242,7 @@ npm.cmd run test
 
 ## 开发、测试与项目文档
 
-- **自动化测试覆盖（54 / 54 通过）**：涵盖数据库 CRUD 与倒序分页、MCP 权限与产物全文读取、Worktree 隔离 / 文件夹自动 Git 初始化 / Junction 共享目录安全解绑 / 合并冲突回滚、多适配器参数与流式解析、Codex `resume` 增量去重计费、Diff 行内批注打包、并行全自动验收与裁判流水线、预算护栏审批联动、Launcher 防误杀过期 PID 等核心链路。
+- **自动化测试覆盖**：涵盖数据库 CRUD 与倒序分页、MCP 权限与产物全文读取、Worktree 隔离 / 文件夹自动 Git 初始化 / Junction 共享目录安全解绑 / 合并冲突回滚、多适配器参数与流式解析、Codex `resume` 增量去重计费、Diff 行内批注打包、并行全自动验收与裁判流水线、预算护栏审批联动、Launcher 防误杀过期 PID 等核心链路。
 - **深入阅读**：
   - [docs/PROJECT_STRUCTURE.md](docs/PROJECT_STRUCTURE.md) — 完整架构图、目录树、SQLite 9 张表结构、Agent 适配细节与 MCP 工具清单
   - [docs/ARCHITECTURE_PLAN.md](docs/ARCHITECTURE_PLAN.md) — 架构设计原则、安全护栏与分阶段实施进度（Phase 0–3 已完成，Phase 4 面向低门槛桌面软件分发）

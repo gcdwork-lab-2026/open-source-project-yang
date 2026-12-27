@@ -10,7 +10,6 @@
 [![Platform](https://img.shields.io/badge/Windows-Native-0078D6?logo=windows&logoColor=white)](#요구-사항-및-빠른-시작)
 [![Protocol](https://img.shields.io/badge/MCP-Streamable%20HTTP-6366F1)](#3-공유-streamable-http-mcp-통신-버스)
 [![Frontend](https://img.shields.io/badge/React-19%20%2B%20Tailwind%20v4-0EA5E9?logo=react&logoColor=white)](#8-듀얼-테마-워크벤치-및-관측성)
-[![Tests](https://img.shields.io/badge/Tests-54%20Passing-10B981)](#테스트-및-문서)
 
 <p>
   <a href="./README.md">English</a> ·
@@ -162,7 +161,7 @@ npm.cmd run stop     # 안전 종료
 npm.cmd run status   # 상태 확인
 npm.cmd run dev      # 개발 모드 (Server :4388 + Vite :5173)
 npm.cmd run build    # 프로덕션 빌드
-npm.cmd run test     # 전체 54개 자동화 테스트 실행
+npm.cmd run test     # 자동화 테스트 실행 후 터미널에서 결과 확인
 ```
 
 > 💡 이전 `AIWork` 버전에서 업그레이드 시: 최초 실행에서 `data/aiwork.sqlite`가 감지되면 자동으로 `data/gcdwork.sqlite`로 마이그레이션되며 기존 `AIWORK_*` 환경 변수도 하위 호환됩니다.
@@ -178,7 +177,7 @@ npm.cmd run test     # 전체 54개 자동화 테스트 실행
 
 ## 테스트 및 문서
 
-- **자동화 테스트 54 / 54 통과**: SQLite 영속성·MCP 권한·자동 Git 초기화 & Worktree/Junction 안전 해제·충돌 롤백·Codex 재개 차분 과금·Diff 리뷰 묶음 전송·병렬 자동 파이프라인·예산 가드레일·런처 PID 검증을 포괄합니다.
+- **자동화 테스트 범위**: SQLite 영속성·MCP 권한·자동 Git 초기화 & Worktree/Junction 안전 해제·충돌 롤백·Codex 재개 차분 과금·Diff 리뷰 묶음 전송·병렬 자동 파이프라인·예산 가드레일·런처 PID 검증을 포괄합니다.
 - **관련 문서**:
   - [docs/PROJECT_STRUCTURE.md](docs/PROJECT_STRUCTURE.md) — 아키텍처 다이어그램, 디렉터리 구조, SQLite 9개 테이블 및 MCP 도구 명세
   - [docs/ARCHITECTURE_PLAN.md](docs/ARCHITECTURE_PLAN.md) — 설계 원칙, 안전 가드레일 및 단계별 로드맵 (Phase 0–3 완료, Phase 4 데스크톱 배포 계획 중)

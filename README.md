@@ -10,7 +10,6 @@ Orchestrate **Codex CLI**, **Antigravity (`agy`)**, **DeepSeek Harness (`dsh`)**
 [![Platform](https://img.shields.io/badge/Windows-Native-0078D6?logo=windows&logoColor=white)](#requirements--quick-start)
 [![Protocol](https://img.shields.io/badge/MCP-Streamable%20HTTP-6366F1)](#3-shared-streamable-http-mcp-bus)
 [![Frontend](https://img.shields.io/badge/React-19%20%2B%20Tailwind%20v4-0EA5E9?logo=react&logoColor=white)](#8-dual-theme-workbench--observability)
-[![Tests](https://img.shields.io/badge/Tests-54%20Passing-10B981)](#testing--documentation)
 
 <p>
   <strong>English</strong> ·
@@ -191,7 +190,7 @@ npm.cmd run status
 # Dev mode (Fastify :4388 + Vite HMR :5173)
 npm.cmd run dev
 
-# Production build & full 54-test integration suite
+# Production build and integration tests (check the terminal summary)
 npm.cmd run build
 npm.cmd run test
 ```
@@ -219,7 +218,7 @@ npm.cmd run test
 
 ## Testing & Documentation
 
-- **54 / 54 Automated Tests Passing** covering SQLite persistence & pagination, MCP authorization & artifact retrieval, Git worktrees / auto-Git bootstrap / NTFS Junction safety / conflict rollback, multi-adapter execution & Codex resume delta billing, Diff comment bundling, parallel auto-verify & judge pipelines, budget guardrails, and launcher PID verification.
+- **Automated test coverage** covering SQLite persistence & pagination, MCP authorization & artifact retrieval, Git worktrees / auto-Git bootstrap / NTFS Junction safety / conflict rollback, multi-adapter execution & Codex resume delta billing, Diff comment bundling, parallel auto-verify & judge pipelines, budget guardrails, and launcher PID verification.
 - **Documentation**:
   - [docs/PROJECT_STRUCTURE.md](docs/PROJECT_STRUCTURE.md) — Architecture diagrams, directory layout, 9 SQLite tables, adapter specs, and MCP tool reference
   - [docs/ARCHITECTURE_PLAN.md](docs/ARCHITECTURE_PLAN.md) — Architectural rationale, safety guardrails, and phased roadmap (Phases 0–3 complete; Phase 4 targets packaged desktop distribution)
